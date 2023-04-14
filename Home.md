@@ -1,4 +1,4 @@
-# Welcome to the basic template by vue3, vutify3, pinia, axios, vue-roter and typescriptwiki!
+# Welcome to the basic template by vue3, vutify3, pinia, axios, vue-roter and typescript wiki!
 
 ## Features
 1. Login form with the back-end api that return access token and refresh token
