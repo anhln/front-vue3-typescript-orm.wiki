@@ -7,3 +7,4 @@
 * Use Notification store to store error when user logging.
 2. Dynamic layout with vue-router-meta and dynamic component in vue
 * Solve the problem is the Login form has its own layout and others views have their own layout.
+[Reference](https://dev.to/lampewebdev/vuejs-pages-with-dynamic-layouts-problems-and-a-solution-4460)
